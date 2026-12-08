@@ -13,7 +13,7 @@ description: Use when the user provides a project repository, README, design doc
 
 ### 1. 先盘点，再提问
 
-读 README、依赖、目录、`git log`/`git shortlog -sn`、issue/PR（有 `gh` 时）、部署链接。事实台账标注来源：文件/commit = 已验证，口述 = 已确认，其余 = 待确认。
+读 README、依赖、目录、`git log`/`git shortlog -sn`、issue/PR（有 `gh` 时）、部署链接。再看远程仓库：`git remote -v` 取地址，`gh repo view --json url,visibility` 取可见性。事实台账标注来源：文件/commit = 已验证，口述 = 已确认，其余 = 待确认。
 
 只问会改变写法的事实：git 里哪个作者是你、个人负责哪部分、团队规模与角色、起止时间、上线与使用情况、可量化结果。一次问完；缺答案用中性表述，不替用户补。问题库见 [references/intake.md](references/intake.md)。
 
@@ -36,7 +36,9 @@ description: Use when the user provides a project repository, README, design doc
 2. **英文 bullets**：动词开头，XYZ；Z 无出处就只写 X by Y。
 3. **面试展开**：每条 bullet 配“难点 / 取舍 / 结果”；填不满两层就删 bullet。
 
-技术栈只列本人用过的，且要出现在“用 X 做了什么”里。模板见 [references/output-formats.md](references/output-formats.md)。
+技术栈只列本人用过的，且要出现在“用 X 做了什么”里。
+
+项目地址只写**可见性确认为公开**的远程仓库：中文条目在最后一条 bullet 之后加 `项目地址：<URL>`，英文加 `Repository: <URL>`；URL 以 `gh repo view` 的 `url` 为准，不改写 SSH 地址、不补全、不猜。私有仓库、无远程、查询失败或可见性不确定：不写进简历，列入待确认或先问用户；绝不编造 URL，也不把内部仓库链接放进公开简历。模板见 [references/output-formats.md](references/output-formats.md)。
 
 ### 5. 交付前审计
 
@@ -49,6 +51,7 @@ description: Use when the user provides a project repository, README, design doc
 ## 硬规则
 
 - 不编造数字、用户、客户、技术、实现细节或上线状态。
+- 项目地址只用验证过且可见性为公开的远程仓库 URL；私有或不确定的不进简历。
 - 不把团队成果写成个人，不抬高角色；技术栈只列本人用过的。
 - 没有量化结果就不写结果；不确定的事实不进 bullet。
 - 每条 bullet 都要经得起“这是你做的吗？怎么做的？结果呢？”三连问。
@@ -62,6 +65,7 @@ description: Use when the user provides a project repository, README, design doc
 | “团队项目，写成我主导更有竞争力” | 面试一问就穿帮。写清个人贡献反而可信。 |
 | “项目用了 Redis/Docker，就写进我的技术栈” | 项目用过不等于你用过；只列本人讲得出的。 |
 | “先写宽泛范围，细节放待确认清单” | 宽泛动词掩盖不了未确认边界；用最窄表述。 |
+| “先放上仓库链接，私有的话用户自己会删” | 用户会直接投出去，链接已经在成稿里。可见性没确认就不写。 |
 
 完整借口表见 [references/audit.md](references/audit.md)。
 
@@ -77,3 +81,5 @@ description: Use when the user provides a project repository, README, design doc
 - 末尾出现“请按实际替换/如与实际不符请修改”。
 - 面试要点是“一般怎么做”，不是“你当时怎么做”。
 - 时间、职级、上线状态是推断出来的。
+- 项目地址是推断或改写出来的 URL，或私有仓库未经确认就写进公开简历。
+- 用“可访问 GitHub 仓库”这类空话代替真实地址。

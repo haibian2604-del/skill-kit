@@ -10,6 +10,7 @@
 
 - 动词 + 做了什么 + 用什么技术 + 解决什么问题（+ 有出处的结果）
 - 2–4 条，按重要性排序
+项目地址：<远程仓库 URL，仅当已确认公开>
 ```
 
 示例（事实：3 人团队；本人负责前端与部分接口；运营团队在用，人数未统计；原先每周手工 Excel 约半天）：
@@ -24,6 +25,8 @@
 ```
 
 “使用人数未统计”“起止年月待确认”放在交付的待确认清单里，不写进 bullet 或标题。技术栈只列本人用过的；Redis、Docker 若只是团队使用而本人没碰，注明或移出。
+
+上面的示例没有可确认公开的远程仓库，所以不写项目地址。有公开仓库时，在最后一条 bullet 之后加一行 `项目地址：https://…`，URL 从 `gh repo view --json url,visibility` 原样取（remote 是 SSH 时也用它返回的 https URL），不改写、不补全。私有仓库、无远程或可见性不确定：不写这一行，列入待确认或先问用户。
 
 时间栏只允许用户确认的 `YYYY.MM – YYYY.MM`；只有时长时写成空白占位 `____.____ – ____.____`，把“实际起止年月”列进待确认，不写“约 4 个月/待补/待确认”。
 
@@ -42,6 +45,8 @@ XYZ：Accomplished **X** by **Y**, measured by **Z**。Z 没有出处时只写 X
 - Developed frontend pages and contributed to Node.js APIs as part of a three-person team.
 - Supported daily use by the operations team after launch (user count not measured).
 ```
+
+远程仓库已确认公开时，在 bullets 之后加一行 `Repository: <URL>`；私有或不确定不写。URL 以 `gh repo view` 返回值为准。
 
 ## 3. 面试展开要点
 
@@ -66,3 +71,5 @@ XYZ：Accomplished **X** by **Y**, measured by **Z**。Z 没有出处时只写 X
 | 使用 Nginx 部署（用户未提） | 编造技术 | 部署在学校服务器（用户口述） |
 | 使用人数未统计（写在 bullet 里） | 简历不该带元注释 | 看板上线后由运营团队日常使用；人数放待确认清单 |
 | 负责三个模块的前后端实现（范围未确认） | 用宽泛词扩写 | 负责商品发布、搜索、聊天三个模块 |
+| 项目地址：https://github.com/…（由 SSH remote 改写，可见性未查） | 改写的 URL 是推断；私有仓库会泄露 | 先查 `gh repo view --json url,visibility`；非 PUBLIC 不写 |
+| 先写上仓库地址，末尾提示“若私有请删除” | 读者只看成稿，链接已经在简历里 | 可见性未确认就不进成稿 |
