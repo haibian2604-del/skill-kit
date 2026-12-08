@@ -8,4 +8,4 @@
 
 ## 状态
 
-仓库刚初始化，暂无 skill。
+- `project-to-resume` — 把一个项目（repo / README / 文档 / 口述）提取成中文项目条目、英文 resume bullets 和面试展开要点；所有数字与归属可追溯，不编造。
